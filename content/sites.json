@@ -75,5 +75,12 @@
     "repo": "uncomfy",
     "url": "https://uncomfy.org",
     "color": "#8DE2E0"
+  },
+  {
+    "name": "HS Miami Mission Trip",
+    "purpose": "High school mission trip, June 2027",
+    "repo": "hsmtrip",
+    "url": "https://hsmtrip.cccomaha.org",
+    "color": "#F5C832"
   }
 ]
