@@ -8,7 +8,7 @@ const fmt = s => tie(esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>')
   .replace(/\[(.+?)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, '<a href="$2">$1</a>'));
-const editUrl = repo => `https://app.pagescms.org/ccc-omaha/${encodeURIComponent(repo)}/main`;
+const editUrl = repo => `https://app.pagescms.org/github/ccc-omaha/${encodeURIComponent(repo)}/main`;
 const pencil = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
 const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
 
