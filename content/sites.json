@@ -82,5 +82,12 @@
     "repo": "hsmtrip",
     "url": "https://hsmtrip.cccomaha.org",
     "color": "#F5C832"
+  },
+  {
+    "name": "Respond",
+    "purpose": "Response time page behind the seat card QR code",
+    "repo": "respond",
+    "url": "https://respond.cccomaha.org",
+    "color": "#F6CBE1"
   }
 ]
